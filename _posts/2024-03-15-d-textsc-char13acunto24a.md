@@ -38,11 +38,11 @@ editor:
   family: Locatello
 - given: Vanessa
   family: Didelez
-bibtex_author: D\textsc{\char13}Acunto, Gabriele and Bonchi, Francesco and Morales,
+bibtex_author: D'Acunto, Gabriele and Bonchi, Francesco and Morales,
   Gianmarco De Francisci and Petri, Giovanni
 author:
 - given: Gabriele
-  family: D\textsc\char13Acunto
+  family: D'Acunto
 - given: Francesco
   family: Bonchi
 - given: Gianmarco De Francisci

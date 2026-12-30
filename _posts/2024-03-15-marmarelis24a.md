@@ -35,7 +35,7 @@ editor:
   family: Locatello
 - given: Vanessa
   family: Didelez
-bibtex_author: Marmarelis, Myrl G. and Steeg, Greg Ver and Galstyan, Aram and Morstatter,
+bibtex_author: Marmarelis, Myrl G. and {Ver Steeg}, Greg and Galstyan, Aram and Morstatter,
   Fred
 author:
 - given: Myrl G.
